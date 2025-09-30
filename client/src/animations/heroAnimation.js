@@ -1,0 +1,1 @@
+// (Empty for now; further GSAP/scroll effects can be added as you expand.)
